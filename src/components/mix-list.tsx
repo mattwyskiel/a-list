@@ -80,7 +80,7 @@ export function MixList({ mixes }: MixListProps) {
           </h2>
           <Link
             href="/api/podcast-feed"
-            className="inline-flex size-8 items-center justify-center rounded-lg text-brand hover:bg-card hover:text-brand-hover"
+            className="inline-flex size-8 items-center justify-center rounded-lg text-primary hover:bg-card hover:text-primary-hover"
             aria-label="Podcast RSS feed"
             title="Podcast RSS feed"
           >
@@ -130,7 +130,7 @@ export function MixList({ mixes }: MixListProps) {
                         <CardTitle className="flex flex-wrap items-center gap-2">
                           <Link
                             href={`/mixes/${mix.slug}`}
-                            className="hover:text-brand"
+                            className="hover:text-primary"
                           >
                             {mix.title}
                           </Link>
@@ -159,7 +159,7 @@ export function MixList({ mixes }: MixListProps) {
                     </div>
                     <Link
                       href={`/mixes/${mix.slug}`}
-                      className="font-medium text-brand hover:text-brand-hover"
+                      className="font-medium text-primary hover:text-primary-hover"
                     >
                       Listen →
                     </Link>

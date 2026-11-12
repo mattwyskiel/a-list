@@ -12,6 +12,7 @@
     "test": "bun test"
   },
   "dependencies": {
+    "@whiskey/design-system": "workspace:*",
     "@a-list/core": "workspace:*",
     "@aws-sdk/client-dynamodb": "catalog:app",
     "@aws-sdk/client-s3": "catalog:app",

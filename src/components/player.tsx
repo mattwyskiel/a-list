@@ -358,7 +358,8 @@ export function Player({ mix }: PlayerProps) {
                       className={cn(
                         buttonVariants({ variant: "ghost" }),
                         "h-auto w-full justify-start whitespace-normal px-3 py-2 text-left",
-                        isActive && "bg-brand/10 text-brand hover:bg-brand/15",
+                        isActive &&
+                          "bg-primary/10 text-primary hover:bg-primary/15",
                       )}
                       href={getChapterHash(chapter.startTime)}
                       onClick={(event) => {

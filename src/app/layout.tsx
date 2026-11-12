@@ -3,13 +3,28 @@ import { PersonalSiteFooter } from "@whiskey/web-ui/components/site/personal-sit
 import { PersonalSiteHeader } from "@whiskey/web-ui/components/site/personal-site-header";
 import type { Metadata } from "next";
 import { cacheLife } from "next/cache";
-import { Inter } from "next/font/google";
+import { Fragment_Mono, Newsreader, Schibsted_Grotesk } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import { ModeToggle } from "@/components/ModeToggle";
 import { ThemeProvider } from "@/components/theme-provider";
 
-const inter = Inter({ subsets: ["latin"] });
+const voice = Newsreader({
+  subsets: ["latin"],
+  axes: ["opsz"],
+  style: ["normal", "italic"],
+  variable: "--font-newsreader",
+});
+const ui = Schibsted_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-schibsted-grotesk",
+});
+const data = Fragment_Mono({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-fragment-mono",
+});
 
 export const metadata: Metadata = {
   title: "The A-List Setlist",
@@ -46,8 +61,12 @@ export default async function RootLayout({
   const currentYear = await getCurrentYear();
 
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.className} min-h-screen antialiased`}>
+    <html
+      lang="en"
+      className={`skin-alist ${voice.variable} ${ui.variable} ${data.variable}`}
+      suppressHydrationWarning
+    >
+      <body className="min-h-screen antialiased">
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
