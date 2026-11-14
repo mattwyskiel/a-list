@@ -66,13 +66,12 @@ export default async function RootLayout({
       className={`skin-alist ${voice.variable} ${ui.variable} ${data.variable}`}
       suppressHydrationWarning
     >
-      <body className="min-h-screen antialiased">
+      <body className="wk min-h-screen antialiased">
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
           enableSystem
           disableTransitionOnChange
-          scriptProps={{ type: "text/plain" }}
         >
           <div className="flex min-h-screen flex-col">
             <PersonalSiteHeader

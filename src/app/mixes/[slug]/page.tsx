@@ -102,7 +102,7 @@ function PlayerFallback() {
     <Card className="overflow-hidden">
       <CardHeader>
         <div className="grid gap-6 md:grid-cols-[220px_1fr] md:items-center">
-          <Skeleton className="aspect-square w-full rounded-lg" />
+          <Skeleton className="aspect-square w-full rounded-xl" />
           <div className="flex flex-col gap-3">
             <Skeleton className="h-3 w-24" />
             <Skeleton className="h-10 w-72 max-w-full md:h-12" />

@@ -54,7 +54,7 @@ function MixCardFallback({ compact = false }: { compact?: boolean }) {
   return (
     <Card>
       <CardHeader className="grid gap-4 sm:grid-cols-[88px_1fr] sm:items-start">
-        <Skeleton className="aspect-square w-full rounded-lg" />
+        <Skeleton className="aspect-square w-full rounded-xl" />
         <div className="flex flex-col gap-3 py-1">
           <div className="flex items-center gap-2">
             <Skeleton className="h-6 w-48 max-w-3/4" />
@@ -76,8 +76,8 @@ function MixListFallback() {
   return (
     <div className="container mx-auto max-w-4xl px-4 py-10 md:py-14">
       <section className="mb-12 grid gap-7 md:grid-cols-[224px_1fr] md:items-start">
-        <div className="rounded-xl border bg-card p-2 shadow-sm">
-          <Skeleton className="aspect-square w-full rounded-lg" />
+        <div className="rounded-xl border bg-card p-2 shadow-1">
+          <Skeleton className="aspect-square w-full rounded-xl" />
         </div>
         <div className="flex flex-col gap-4 pt-1">
           <Skeleton className="h-12 w-72 max-w-full md:h-14" />
@@ -92,7 +92,7 @@ function MixListFallback() {
       <section className="flex flex-col gap-4">
         <div className="flex items-center justify-between">
           <Skeleton className="h-8 w-40" />
-          <Skeleton className="size-8 rounded-lg" />
+          <Skeleton className="size-8 rounded-xl" />
         </div>
         <div className="flex flex-col gap-3">
           <MixCardFallback />

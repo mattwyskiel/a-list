@@ -66,21 +66,18 @@ function ChapterTitle({ title }: { title: string }) {
   return (
     <>
       {track.trackNumber ? (
-        <span className="mr-2 font-mono text-muted-foreground/65 text-xs tabular-nums">
+        <span className="mr-2 font-mono text-muted-foreground text-xs tabular-nums">
           {String(track.trackNumber).padStart(2, "0")}
         </span>
       ) : null}
       <span className="font-semibold">{track.artist}</span>
-      <span className="text-muted-foreground/65"> — </span>
+      <span className="text-muted-foreground"> — </span>
       <span className="font-medium">{track.title}</span>
       {track.modification ? (
-        <span className="text-muted-foreground/80">
-          {" "}
-          ({track.modification})
-        </span>
+        <span className="text-muted-foreground"> ({track.modification})</span>
       ) : null}
       {track.annotations.map((annotation) => (
-        <span className="text-muted-foreground/65" key={annotation}>
+        <span className="text-muted-foreground" key={annotation}>
           {" "}
           [{annotation}]
         </span>
@@ -287,7 +284,7 @@ export function Player({ mix }: PlayerProps) {
         <div className="grid gap-6 md:grid-cols-[220px_1fr] md:items-center">
           <Image
             alt={`${mix.title} album art`}
-            className="aspect-square rounded-lg object-cover shadow-sm"
+            className="aspect-square rounded-xl object-cover shadow-1"
             height={440}
             src={getAlbumArtUrl(mix)}
             width={440}
@@ -323,7 +320,7 @@ export function Player({ mix }: PlayerProps) {
         />
         {youtubeEmbedUrl ? (
           <section className="flex flex-col gap-3">
-            <div className="aspect-video overflow-hidden rounded-xl border bg-card shadow-sm">
+            <div className="aspect-video overflow-hidden rounded-xl border bg-card shadow-1">
               <iframe
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen

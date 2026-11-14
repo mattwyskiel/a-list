@@ -48,10 +48,10 @@ export function MixList({ mixes }: MixListProps) {
   return (
     <div className="container mx-auto max-w-4xl px-4 py-10 md:py-14">
       <section className="mb-12 grid gap-7 md:grid-cols-[224px_1fr] md:items-start">
-        <div className="rounded-xl border bg-card p-2 shadow-sm">
+        <div className="rounded-xl border bg-card p-2 shadow-1">
           <Image
             alt="The A-List Setlist podcast cover"
-            className="aspect-square rounded-lg object-cover"
+            className="aspect-square rounded-xl object-cover"
             src={DEFAULT_ALBUM_ART_URL}
             height={416}
             width={416}
@@ -63,8 +63,8 @@ export function MixList({ mixes }: MixListProps) {
             The A-List Setlist
           </h1>
           <p className="max-w-xl text-muted-foreground text-xl leading-relaxed">
-            My favorite mixes, archived in one place: a record of where my
-            creative energy has gone, and a standing invitation to press play.
+            My favorite mixes, archived here: a record of where my creative
+            energy has gone, and a standing invitation to press play.
           </p>
           <p className="font-mono text-muted-foreground text-sm uppercase tracking-[0.18em]">
             {mixes.length} mixes
@@ -107,14 +107,11 @@ export function MixList({ mixes }: MixListProps) {
               const isLatest = index === 0;
 
               return (
-                <Card
-                  key={mix.id}
-                  className="transition-shadow hover:shadow-sm"
-                >
+                <Card key={mix.id} className="transition-shadow hover:shadow-1">
                   <CardHeader className="grid gap-4 sm:grid-cols-[88px_1fr] sm:items-start">
                     <Link
                       href={`/mixes/${mix.slug}`}
-                      className="relative block aspect-square w-full overflow-hidden rounded-lg border bg-card shadow-sm"
+                      className="relative block aspect-square w-full overflow-hidden rounded-xl border bg-card shadow-1"
                       aria-label={`Listen to ${mix.title}`}
                     >
                       <Image
