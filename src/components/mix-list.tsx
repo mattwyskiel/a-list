@@ -1,3 +1,4 @@
+import { SignalWave } from "@whiskey/web-ui/components/brand/signal-wave";
 import { Badge } from "@whiskey/web-ui/components/ui/badge";
 import {
   Card,
@@ -59,9 +60,14 @@ export function MixList({ mixes }: MixListProps) {
           />
         </div>
         <div className="flex flex-col gap-4 pt-1">
-          <h1 className="text-balance font-bold text-4xl tracking-tight md:text-5xl">
-            The A-List Setlist
-          </h1>
+          <div className="flex items-center justify-between gap-4">
+            <h1 className="text-balance font-bold text-4xl tracking-tight md:text-5xl">
+              The A-List Setlist
+            </h1>
+            <div className="hidden w-[32%] shrink-0 sm:block">
+              <SignalWave />
+            </div>
+          </div>
           <p className="max-w-xl text-muted-foreground text-xl leading-relaxed">
             My favorite mixes, archived here: a record of where my creative
             energy has gone, and a standing invitation to press play.

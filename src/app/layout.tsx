@@ -3,18 +3,12 @@ import { PersonalSiteFooter } from "@whiskey/web-ui/components/site/personal-sit
 import { PersonalSiteHeader } from "@whiskey/web-ui/components/site/personal-site-header";
 import type { Metadata } from "next";
 import { cacheLife } from "next/cache";
-import { Fragment_Mono, Newsreader, Schibsted_Grotesk } from "next/font/google";
+import { Fragment_Mono, Schibsted_Grotesk } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import { ModeToggle } from "@/components/ModeToggle";
 import { ThemeProvider } from "@/components/theme-provider";
 
-const voice = Newsreader({
-  subsets: ["latin"],
-  axes: ["opsz"],
-  style: ["normal", "italic"],
-  variable: "--font-newsreader",
-});
 const ui = Schibsted_Grotesk({
   subsets: ["latin"],
   variable: "--font-schibsted-grotesk",
@@ -63,7 +57,7 @@ export default async function RootLayout({
   return (
     <html
       lang="en"
-      className={`skin-alist ${voice.variable} ${ui.variable} ${data.variable}`}
+      className={`skin-alist ${ui.variable} ${data.variable}`}
       suppressHydrationWarning
     >
       <body className="wk min-h-screen antialiased">
