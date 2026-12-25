@@ -5,6 +5,7 @@ import {
 } from "@whiskey/web-ui/components/ui/card";
 import { Skeleton } from "@whiskey/web-ui/components/ui/skeleton";
 import { Suspense } from "react";
+
 import { MixList } from "@/components/mix-list";
 import type { MixDuration } from "@/lib/duration";
 

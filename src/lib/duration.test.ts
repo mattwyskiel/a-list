@@ -1,6 +1,7 @@
 /// <reference types="bun-types" />
 
 import { describe, expect, test } from "bun:test";
+
 import { formatMixDuration } from "./duration";
 
 describe("formatMixDuration", () => {

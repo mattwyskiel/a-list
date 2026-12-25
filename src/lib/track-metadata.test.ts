@@ -1,6 +1,7 @@
 /// <reference types="bun-types" />
 
 import { describe, expect, test } from "bun:test";
+
 import { formatTrackTitle, parseTrackMetadata } from "./track-metadata";
 
 describe("parseTrackMetadata", () => {

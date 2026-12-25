@@ -1,5 +1,7 @@
 import { describe, expect, it } from "bun:test";
+
 import { renderToStaticMarkup } from "react-dom/server";
+
 import { Player, type PlayerProps } from "./player";
 
 const mix: PlayerProps["mix"] = {

@@ -10,6 +10,7 @@ import { ArrowLeft } from "lucide-react";
 import type { Metadata, ResolvingMetadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+
 import { Player } from "@/components/player";
 import { getAlbumArtUrl } from "@/lib/album-art";
 

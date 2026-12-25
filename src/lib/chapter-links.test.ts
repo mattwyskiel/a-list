@@ -1,4 +1,5 @@
 import { describe, expect, it } from "bun:test";
+
 import { getChapterHash, parseChapterHash } from "./chapter-links";
 
 describe("chapter deep links", () => {

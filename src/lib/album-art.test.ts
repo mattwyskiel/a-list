@@ -1,6 +1,7 @@
 /// <reference types="bun-types" />
 
 import { describe, expect, test } from "bun:test";
+
 import { DEFAULT_ALBUM_ART_URL, getAlbumArtUrl } from "./album-art";
 
 describe("getAlbumArtUrl", () => {

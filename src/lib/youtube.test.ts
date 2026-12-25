@@ -1,6 +1,7 @@
 /// <reference types="bun-types" />
 
 import { describe, expect, test } from "bun:test";
+
 import { getYouTubeEmbedUrl, getYouTubeVideoId } from "./youtube";
 
 const videoId = "dQw4w9WgXcQ";

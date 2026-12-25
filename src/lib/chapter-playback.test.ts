@@ -1,4 +1,5 @@
 import { describe, expect, it, mock } from "bun:test";
+
 import { seekChapterAudio } from "./chapter-playback";
 
 function createAudio(readyState = 1, duration = 600) {
