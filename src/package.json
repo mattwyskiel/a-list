@@ -32,7 +32,7 @@
     "react-h5-audio-player": "catalog:ui",
     "tailwind-merge": "catalog:ui",
     "tw-animate-css": "catalog:ui",
-    "zod": "catalog:app"
+    "zod": "catalog:"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "catalog:app",

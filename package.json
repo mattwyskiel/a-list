@@ -12,7 +12,7 @@
     "cancel-deploy:dev": "pulumi cancel -s dev --yes"
   },
   "devDependencies": {
-    "@types/bun": "catalog:dev"
+    "@types/bun": "catalog:"
   },
   "peerDependencies": {
     "typescript": "catalog:"
