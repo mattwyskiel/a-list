@@ -9,7 +9,6 @@ import {
 } from "@whiskey/web-ui/components/ui/card";
 import {
   Empty,
-  EmptyDescription,
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
@@ -45,8 +44,6 @@ function formatDate(date: string): string {
 }
 
 export function MixList({ mixes }: MixListProps) {
-  const latestMix = mixes.at(0);
-
   return (
     <div className="container mx-auto max-w-4xl px-4 py-10 md:py-14">
       <section className="mb-12 grid gap-7 md:grid-cols-[224px_1fr] md:items-start">
@@ -70,20 +67,20 @@ export function MixList({ mixes }: MixListProps) {
             </div>
           </div>
           <p className="max-w-xl text-muted-foreground text-xl leading-relaxed">
-            My favorite mixes, archived here: a record of where my creative
-            energy has gone, and a standing invitation to press play.
+            My favorite DJ mixes, archived here.
           </p>
-          <p className="font-mono text-muted-foreground text-sm uppercase tracking-[0.18em]">
-            {mixes.length} mixes
-            {latestMix ? ` · latest ${formatDate(latestMix.publishDate)}` : ""}
-          </p>
+          {mixes.length > 0 ? (
+            <p className="font-mono text-muted-foreground text-sm uppercase tracking-[0.18em]">
+              {mixes.length} {mixes.length === 1 ? "mix" : "mixes"}
+            </p>
+          ) : null}
         </div>
       </section>
 
       <section className="flex flex-col gap-4" aria-labelledby="mixes-heading">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
           <h2 id="mixes-heading" className="font-semibold text-2xl">
-            Latest mixes
+            Mixes
           </h2>
           <Link
             href="/api/podcast-feed"
@@ -101,10 +98,7 @@ export function MixList({ mixes }: MixListProps) {
               <EmptyMedia variant="icon">
                 <Disc3 />
               </EmptyMedia>
-              <EmptyTitle>No mixes published yet</EmptyTitle>
-              <EmptyDescription>
-                Check back soon for the first A-List Setlist entry.
-              </EmptyDescription>
+              <EmptyTitle>No mixes yet</EmptyTitle>
             </EmptyHeader>
           </Empty>
         ) : (

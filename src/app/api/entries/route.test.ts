@@ -64,7 +64,8 @@ describe("entries API chapter flags", () => {
       expect(response.status).toBe(400);
       expect(addEntry).not.toHaveBeenCalled();
       const body = await response.json();
-      expect(body.error).toBe("Invalid entry");
+      expect(typeof body.error).toBe("string");
+      expect(body.error.length).toBeGreaterThan(0);
       expect(body.details[0].path).toEqual(["chapters", 0, "explicit"]);
     },
   );

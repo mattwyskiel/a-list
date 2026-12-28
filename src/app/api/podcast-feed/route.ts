@@ -36,7 +36,7 @@ export async function GET(_request: Request) {
 
   const podcast = new Podcast({
     title: "The A-List Setlist",
-    description: "DJ Mixes from A-List",
+    description: "Mixes by DJ A-List",
     feedUrl: "https://a-list.mattwyskiel.com/api/podcast-feed",
     siteUrl: "https://mattwyskiel.com",
     imageUrl: DEFAULT_ALBUM_ART_URL,

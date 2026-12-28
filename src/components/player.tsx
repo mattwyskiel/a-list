@@ -291,9 +291,6 @@ export function Player({ mix }: PlayerProps) {
             priority
           />
           <div className="flex flex-col gap-3">
-            <p className="font-mono text-muted-foreground text-xs uppercase tracking-[0.2em]">
-              now playing
-            </p>
             <CardTitle className="text-3xl tracking-tight md:text-4xl">
               {mix.title}
             </CardTitle>
